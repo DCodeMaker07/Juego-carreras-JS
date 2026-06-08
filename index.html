@@ -1,0 +1,60 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Runner</title>
+
+    <script src="phaser.js"></script>
+    <script src="juego.js"></script>
+    <script src="principal.js"></script>
+</head>
+
+<body class="min-h-dvh bg-zinc-200">
+
+    <div class="w-full min-h-dvh flex justify-center items-center">
+
+        <div class="flex flex-col items-center gap-4">
+
+            <!-- Portada -->
+            <div class="text-center">
+                <h1 class="text-3xl font-bold">
+                    CARRERAS
+                </h1>
+
+                <p class="text-lg">
+                    Elio David
+                </p>
+            </div>
+
+            <!-- HUD -->
+            <div class="bg-white rounded-lg shadow px-6 py-3 flex gap-8">
+
+                <div>
+                    <span class="font-bold">Puntos:</span>
+                    <span id="score">0</span>
+                </div>
+
+                <div>
+                    <span class="font-bold">Vidas:</span>
+                    <span id="vidas">3</span>
+                </div>
+
+                <div>
+                    <span class="font-bold">Nivel:</span>
+                    <span id="nivel">1</span>
+                </div>
+
+            </div>
+
+            <!-- Juego -->
+            <div id="bloque_juego"></div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
